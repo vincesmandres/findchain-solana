@@ -2,6 +2,8 @@
 
 FindChain is a Solana lost-and-found dApp. Finders register found items, viewers browse public on-chain records, claimants claim items, and finders mark a claimed item returned before closing its account.
 
+**Developed as a final project for the WayLearn Solana Engineering Track (Advanced Bootcamp).** See the [WayLearn certificate](#waylearn-certificate).
+
 ## Live application
 
 Production URL: [https://findchain-web.vercel.app](https://findchain-web.vercel.app). The site is hosted on Vercel and connects to Solana Devnet by default.
@@ -113,10 +115,11 @@ Use a local deployer keypair securely, never commit it, and set the Solana CLI/A
 
 For integration checks against the already deployed program, run `anchor test --skip-local-validator --skip-build --skip-deploy --provider.cluster devnet`. This signs real transactions and uses Devnet SOL; the recorded test lifecycle closes its item PDA.
 
-## Certificate identification
+## WayLearn certificate
 
-- Full name: `[enter manually]`
-- Email used for WayLearn registration: `[enter manually]`
+WayLearn Technologies, with support from the Solana Foundation, recognized Maikel Andres Vinces Mendoza for completing the **Solana Engineering Track: Advanced Bootcamp** and accrediting his final Solana application. The bootcamp ran from November 9 to 22, 2026.
+
+[![WayLearn Solana Engineering Track Advanced Bootcamp certificate for Maikel Andres Vinces Mendoza](docs/evidence/waylearn-advanced-certificate.webp)](docs/evidence/waylearn-advanced-certificate.webp)
 
 ## Evidence
 
